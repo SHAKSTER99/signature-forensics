@@ -1,0 +1,489 @@
+{
+  "protocol": {
+    "name": "writer-independent",
+    "seed": 2026,
+    "description": "Each synthetic writer is placed entirely in train, validation, or test. The strokes are abstract fixtures under CC0, not biometric samples."
+  },
+  "records": [
+    {
+      "sample_id": "synthetic-w01-g1",
+      "relpath": "signatures/w01_g1.png",
+      "writer_id": "synthetic-w01",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "776b321ce6f49fbe34ca68cf804062caed677f94146b88c61f0397cd5b3017f0",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w01-g2",
+      "relpath": "signatures/w01_g2.png",
+      "writer_id": "synthetic-w01",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "0ea2f90ff04129be13fd075e80188febe89a14d53dfe8669edc1f38e08041fc6",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w01-g3",
+      "relpath": "signatures/w01_g3.png",
+      "writer_id": "synthetic-w01",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "ed7d391dad017c88f421a138d2408cb52aae8ee8c2c489043b539e3cd73c52f3",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w01-g4",
+      "relpath": "signatures/w01_g4.png",
+      "writer_id": "synthetic-w01",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "8c081c97315c609b8bb89248eb1fc13a715a8a6f4b623c2365eb834af0b0aa6b",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w02-g1",
+      "relpath": "signatures/w02_g1.png",
+      "writer_id": "synthetic-w02",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "24ade189a25bb4222e0f55290992fdb921cc278968b7cebb3116f097942087a4",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "validation"
+    },
+    {
+      "sample_id": "synthetic-w02-g2",
+      "relpath": "signatures/w02_g2.png",
+      "writer_id": "synthetic-w02",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "78d75dc37db8577a979214ac3a32a07e478dc02043dbff4f0864b50fb29b8027",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "validation"
+    },
+    {
+      "sample_id": "synthetic-w02-g3",
+      "relpath": "signatures/w02_g3.png",
+      "writer_id": "synthetic-w02",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "bb05a0af6c901c40faa1ed4aefce1a3f30a1878e38524c7b497fc1fe67433958",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "validation"
+    },
+    {
+      "sample_id": "synthetic-w02-g4",
+      "relpath": "signatures/w02_g4.png",
+      "writer_id": "synthetic-w02",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "0bf48efd7de602a8a768438a7fe81f6aa45cfd70f8beab317b2a6ab0f9e756c6",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "validation"
+    },
+    {
+      "sample_id": "synthetic-w03-g1",
+      "relpath": "signatures/w03_g1.png",
+      "writer_id": "synthetic-w03",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "38009bf3b76d75e5513ddc97d5b6391827ed9f7e8df151b7fc615636942466db",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w03-g2",
+      "relpath": "signatures/w03_g2.png",
+      "writer_id": "synthetic-w03",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "4c67ba00606e2882fc1f21640d32158bae8c8361d6c31e8ea36d3dd997919012",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w03-g3",
+      "relpath": "signatures/w03_g3.png",
+      "writer_id": "synthetic-w03",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "f700fdd4feca6c462e23afc5fb2ee5b3cac3f4fed89a97932eb267183f9e824e",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w03-g4",
+      "relpath": "signatures/w03_g4.png",
+      "writer_id": "synthetic-w03",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "0fa9788ac4a32b1430183c49271a12524c530ebb5fc94c254a5cee1a2ff3ccd8",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w04-g1",
+      "relpath": "signatures/w04_g1.png",
+      "writer_id": "synthetic-w04",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "7c5e60417826cc4bbc308414adcac747b6ab8b2d0d14e375672244775e728acb",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w04-g2",
+      "relpath": "signatures/w04_g2.png",
+      "writer_id": "synthetic-w04",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "84fa43502bb8823c53dcf56b84b28b297f8bedd309427393aec05457d9334277",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w04-g3",
+      "relpath": "signatures/w04_g3.png",
+      "writer_id": "synthetic-w04",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "c92c54bf2dc7edc5ea04ba5164cb0b1fcd136b4154bd0f612d86dcbb70134f07",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w04-g4",
+      "relpath": "signatures/w04_g4.png",
+      "writer_id": "synthetic-w04",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "61683ec8b23e5cae3697b99016a99df3cea3f6c01d0d6102ae2054fd921a7e41",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w05-g1",
+      "relpath": "signatures/w05_g1.png",
+      "writer_id": "synthetic-w05",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "96513c61edef3e3379c4e6821fcdf345cbabb378d89c99c1c53a1427dc19ef0b",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "test"
+    },
+    {
+      "sample_id": "synthetic-w05-g2",
+      "relpath": "signatures/w05_g2.png",
+      "writer_id": "synthetic-w05",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "4d484f0ae92af29f74666065d7b2e786b4a8464ef8a48b135b90168f8a677520",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "test"
+    },
+    {
+      "sample_id": "synthetic-w05-g3",
+      "relpath": "signatures/w05_g3.png",
+      "writer_id": "synthetic-w05",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "1c805e37551486891a12eefbccf5d35699cbc887d4aee216a1b2cef6e255ba1f",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "test"
+    },
+    {
+      "sample_id": "synthetic-w05-g4",
+      "relpath": "signatures/w05_g4.png",
+      "writer_id": "synthetic-w05",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "da39352e732fbc5adf207f6404de726fbb00298e012e97f69518f685551536b1",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "test"
+    },
+    {
+      "sample_id": "synthetic-w06-g1",
+      "relpath": "signatures/w06_g1.png",
+      "writer_id": "synthetic-w06",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "0cc5cf09f3f59fbe954168118b1db662a31183e5072372ca0bff810b5b37639f",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w06-g2",
+      "relpath": "signatures/w06_g2.png",
+      "writer_id": "synthetic-w06",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "0362afa97671f5435086b205b34a32d54df3ea3eac2200b80e499cd94e780e19",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w06-g3",
+      "relpath": "signatures/w06_g3.png",
+      "writer_id": "synthetic-w06",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "436ed076f3489de0bb701f67cba05d478823998b39bfdb9ab4f1cf094f1b77f0",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    },
+    {
+      "sample_id": "synthetic-w06-g4",
+      "relpath": "signatures/w06_g4.png",
+      "writer_id": "synthetic-w06",
+      "label": "genuine",
+      "script": "synthetic",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0",
+      "sha256": "4b10ed7371d97fe010f3d1afa72b8bd02da8293c95434c5f521b54d0a0ab7100",
+      "width": 480,
+      "height": 200,
+      "notes": "Abstract pen stroke. Not a real person and not a forgery of one.",
+      "split": "train"
+    }
+  ],
+  "documents": [
+    {
+      "relpath": "documents/consistent.png",
+      "sha256": "4a4d20327d805ee54ab023d7286df98ff39d9da69d4deab413a751dd1b69cbcc",
+      "width": 800,
+      "height": 1100,
+      "roi": [
+        120,
+        760,
+        520,
+        180
+      ],
+      "notes": "Same paper and noise under the stroke and around it. Known negative for a paste.",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0"
+    },
+    {
+      "relpath": "documents/spliced.png",
+      "sha256": "129643cb5c40fdbf59305c3bba85fe1dbe4f01c0d431f5c14bba439328008951",
+      "width": 800,
+      "height": 1100,
+      "roi": [
+        120,
+        760,
+        520,
+        180
+      ],
+      "notes": "The signature box was pasted from a cooler, noisier, differently compressed patch. Known positive for a consistency review.",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0"
+    },
+    {
+      "relpath": "documents/bright.png",
+      "sha256": "d83caaf1ff42d0d87b1b07a04fc0a9e2502e297d5848faf1b081abc685b149ff",
+      "width": 800,
+      "height": 1100,
+      "roi": [
+        120,
+        760,
+        520,
+        180
+      ],
+      "notes": "Light paper, dark crisp ink. A visual-condition reference, not a new document.",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0"
+    },
+    {
+      "relpath": "documents/yellowed.png",
+      "sha256": "66e7eaf006f59fe20c7cd4e9abb22d48a53c745fe2a864efcbd312e7564e5330",
+      "width": 800,
+      "height": 1100,
+      "roi": [
+        120,
+        760,
+        520,
+        180
+      ],
+      "notes": "Higher b*, fainter ink, more specks. A visual-condition comparison, not a calendar age.",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0"
+    },
+    {
+      "relpath": "documents/incremental.pdf",
+      "sha256": "0f082dac94e6e4c48a5a4ca37b94d8718b70c378a7e7ff9a77deea6b431c7ce8",
+      "notes": "Synthetic PDF with an incremental /Prev update and a modification time before the creation time.",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0"
+    },
+    {
+      "relpath": "documents/clean.pdf",
+      "sha256": "1f0150b7b3a86dbc51bc8850582eb05731558beb15b3f7e11b18ac0a7ac11068",
+      "notes": "Synthetic PDF with consistent dates and a single save.",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0"
+    },
+    {
+      "relpath": "documents/exif.jpg",
+      "sha256": "3800d1a7b3acbc3424661eefda13681106810b5d9934236bc1459e6489c3ef7b",
+      "notes": "Synthetic JPEG whose EXIF DateTime is in 2030, so the future-date check has a known positive.",
+      "source": "bundled-synthetic",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "demos": {
+    "same-writer": {
+      "references": [
+        "signatures/w01_g1.png",
+        "signatures/w01_g2.png"
+      ],
+      "questioned": [
+        "signatures/w01_g3.png"
+      ],
+      "script": "synthetic"
+    },
+    "other-writer": {
+      "references": [
+        "signatures/w01_g1.png",
+        "signatures/w01_g2.png"
+      ],
+      "questioned": [
+        "signatures/w02_g1.png"
+      ],
+      "script": "synthetic"
+    },
+    "arabic-notice": {
+      "references": [
+        "signatures/w01_g1.png",
+        "signatures/w01_g2.png"
+      ],
+      "questioned": [
+        "signatures/w02_g1.png"
+      ],
+      "script": "arabic",
+      "note": "The strokes are synthetic, not Arabic writing. The script field is set to arabic so the uncalibrated-script notice can be reviewed."
+    },
+    "spliced": {
+      "file": "documents/spliced.png",
+      "roi": [
+        120,
+        760,
+        520,
+        180
+      ]
+    },
+    "consistent": {
+      "file": "documents/consistent.png",
+      "roi": [
+        120,
+        760,
+        520,
+        180
+      ]
+    },
+    "condition": {
+      "reference": "documents/bright.png",
+      "questioned": "documents/yellowed.png"
+    },
+    "pdf": {
+      "file": "documents/incremental.pdf"
+    },
+    "exif": {
+      "file": "documents/exif.jpg"
+    }
+  }
+}

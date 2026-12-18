@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sigforensics"
+version = "0.1.0"
+description = "Defensive offline signature verification and document-image forensics."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.32",
+  "python-multipart>=0.0.12",
+  "pillow>=10.4",
+  "numpy>=1.26",
+  "pypdf>=5.0",
+  "pymupdf>=1.24",
+]
+
+[project.optional-dependencies]
+signet = ["torch"]
+dev = ["pytest", "httpx"]
+
+[project.scripts]
+sigforensics = "sigforensics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.vercel]
+entrypoint = "app:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
