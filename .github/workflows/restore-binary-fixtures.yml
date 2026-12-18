@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - ".binary-staging/**"
+      - ".github/workflows/restore-binary-fixtures.yml"
 
 permissions:
   contents: write
